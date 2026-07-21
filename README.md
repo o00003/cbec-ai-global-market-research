@@ -179,6 +179,18 @@ python3 scripts/scaffold_industry_os.py "泰国电力电缆行业" \
 
 市场调研到 SEO 执行的全链路自动化（新建技能，开发中）
 
+## 📦 子技能 / Sub-skills
+
+本仓库除根技能外，附带可独立安装的子技能：
+
+### `factory-overseas-ai-toolkit` — 工厂出海 AI 工具箱
+
+面向中国 B2B 出口制造企业的 AI 外贸作战编排层。把搜索发现（Firecrawl MCP）、定点深挖（wigolo）、本地 AI 合成（OmniRoute）、外贸业务技能（ft-*）与邮件 / 法务整合成「找客户 → 挖情报 → 背调 → 写开发信 → 监控 → 成交 / 法务」流水线。
+
+- 功能：9 大能力（找买家 / 抽竞品 / 爬整站 / 监控变更 / 背调 / 写开发信 / 深度调研 / 出单据 / 审合同）
+- 文档：`factory-overseas-ai-toolkit/README.md`（功能介绍）、`SKILL.md`（编排指令）、`references/`（环境配置 + 实战示例）
+- 安装：`cp -r factory-overseas-ai-toolkit ~/.workbuddy/skills/`
+
 ## 更新日志
 
 ### v2.0 (2026-06)
